@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DERAILED — Derailed by design.</title>
+  <meta name="description" content="DERAILED. Un meeting d'art urbain où le vélo devient toile. Des artistes locaux customisent en live des vélos d'occasion. Une initiative de PRO VELO Région Lausanne." />
+  <meta name="theme-color" content="#0A0A0A" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Rubik+Mono+One&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== GRAIN OVERLAY ===== -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===== SCROLL PROGRESS ===== -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===== STICKY FLOATING RSVP ===== -->
+  <a href="#inscription" class="sticky-cta" id="stickyCta" data-cursor="cta" aria-label="Aller à l'inscription">
+    <span class="sticky-cta__pulse" aria-hidden="true"></span>
+    <span class="sticky-cta__txt">RSVP</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </svg>
+  </a>
+
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"></div>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#hero" class="header__logo" data-cursor="link">
+        <span>DERAILED</span>
+        <span class="header__logo-mark">×</span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#concept" data-cursor="link">Concept</a>
+        <a href="#parcours" data-cursor="link">Parcours</a>
+        <a href="#artistes" data-cursor="link">Artistes</a>
+        <a href="#programme" data-cursor="link">Programme</a>
+        <a href="#inscription" class="nav__cta" data-cursor="link">Inscription</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE NAV ===== -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <a href="#concept">Concept</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#artistes">Artistes</a>
+    <a href="#programme">Programme</a>
+    <a href="#partenaires">Partenaires</a>
+    <a href="#inscription" class="mobile-nav__cta">Réserve ta place</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img
+        src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=2000&q=80"
+        alt=""
+        aria-hidden="true"
+      />
+      <div class="hero__bg-overlay"></div>
+    </div>
+
+    <div class="hero__meta hero__meta--left">
+      <span class="dot"></span>
+      <span>Une initiative de PRO VELO Région Lausanne</span>
+    </div>
+
+    <div class="hero__meta hero__meta--right">
+      <span>SAM. 03.10.2026</span>
+      <span class="hero__meta-sep">/</span>
+      <span>LE ROMANDIE — LAUSANNE</span>
+    </div>
+
+    <div class="hero__content">
+      <div class="hero__kicker hero-fade">
+        <span class="line"></span>
+        <span>ÉDITION 01 — LAUSANNE</span>
+        <span class="line"></span>
+      </div>
+
+      <h1 class="hero__title" aria-label="DERAILED">
+        <span class="hero__title-row" aria-hidden="true">
+          <span class="hero__letter">D</span><span class="hero__letter">E</span><span class="hero__letter">R</span><span class="hero__letter hero__letter--wrap"><span class="hero__title-accent">A</span></span><span class="hero__letter">I</span>
+        </span>
+        <span class="hero__title-row" aria-hidden="true">
+          <span class="hero__letter">L</span><span class="hero__letter">E</span><span class="hero__letter">D</span>
+        </span>
+      </h1>
+
+      <p class="hero__sub hero-fade">Derailed by design.</p>
+
+      <div class="hero__cta-row hero-fade">
+        <a href="#inscription" class="btn btn--primary" data-cursor="cta">
+          <span>Réserve ta place</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </a>
+        <a href="#concept" class="btn btn--ghost" data-cursor="link">Découvrir</a>
+      </div>
+    </div>
+
+    <!-- Sticker -->
+    <div class="sticker sticker--hero">
+      <svg viewBox="0 0 120 120">
+        <defs>
+          <path id="circlePathHero" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0" />
+        </defs>
+        <text font-size="11" letter-spacing="2" fill="currentColor">
+          <textPath href="#circlePathHero">
+            ÉDITION LIMITÉE · MADE IN LAUSANNE · 1 / 100 ·
+          </textPath>
+        </text>
+        <text x="60" y="66" text-anchor="middle" font-size="14" fill="currentColor">01</text>
+      </svg>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll">
+      <span>SCROLL</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+
+    <!-- Countdown -->
+    <div class="hero__countdown" id="countdown">
+      <span class="hero__countdown-num" id="countdownNum">—</span>
+      <span class="hero__countdown-label">jours avant l'événement</span>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>DERAILED BY DESIGN</span><span class="marquee__star">✺</span>
+      <span>ART URBAIN × VÉLO</span><span class="marquee__star">✺</span>
+      <span>LAUSANNE 03.10.26</span><span class="marquee__star">✺</span>
+      <span>ÉDITION 01</span><span class="marquee__star">✺</span>
+      <span>DERAILED BY DESIGN</span><span class="marquee__star">✺</span>
+      <span>ART URBAIN × VÉLO</span><span class="marquee__star">✺</span>
+      <span>LAUSANNE 03.10.26</span><span class="marquee__star">✺</span>
+      <span>ÉDITION 01</span><span class="marquee__star">✺</span>
+    </div>
+  </div>
+
+  <!-- ===== MANIFESTO ===== -->
+  <section class="manifesto" id="manifesto">
+    <div class="container">
+      <p class="manifesto__label reveal">— Manifeste 01</p>
+      <h2 class="manifesto__text reveal">
+        Le vélo n'est plus un transport.<br />
+        C'est un <span class="hl">souvenir</span> de bon moment<br />
+        que tu pédales.
+      </h2>
+      <div class="manifesto__signature reveal">
+        <svg viewBox="0 0 200 60" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+          <path d="M5,40 Q20,10 40,30 T80,25 Q100,15 120,30 T160,35 Q180,28 195,38" />
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONCEPT ===== -->
+  <section class="concept" id="concept">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-num">02</span>
+        <span class="section-label">Le concept</span>
+      </div>
+
+      <div class="concept__grid">
+        <div class="concept__text">
+          <h2 class="reveal">
+            Une journée. Une nuit.<br />
+            Des vélos qui deviennent<br />
+            <span class="hl">des œuvres</span>.
+          </h2>
+          <p class="reveal">
+            Des graffeurs, illustrateur·rices, créateur·rices de bijoux,
+            tatoueur·ses et stylistes locaux customisent en live des
+            vélos d'occasion. DJ set, bar, ateliers mécaniques, bourse
+            aux vélos PRO VELO — tout sous le même toit, le temps d'une
+            édition.
+          </p>
+          <p class="reveal">
+            Tu repars avec ta machine repensée, ou juste avec les yeux
+            qui piquent.
+          </p>
+          <ul class="concept__chips reveal">
+            <li>Live customisation</li>
+            <li>DJ set</li>
+            <li>Bourse aux vélos</li>
+            <li>Ateliers</li>
+            <li>Bar</li>
+          </ul>
+        </div>
+
+        <div class="concept__visual reveal">
+          <div class="concept__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1200&q=80"
+              alt="Détail d'un vélo customisé à la peinture"
+            />
+            <div class="concept__tape concept__tape--1">DERAILED ✺ 01</div>
+            <div class="concept__tape concept__tape--2">NO REFUND</div>
+          </div>
+          <div class="concept__caption">
+            <span>FIG. 01</span>
+            <span>— Live painting, édition pilote</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section break: spray stroke -->
+  <div class="spray-divider" aria-hidden="true">
+    <svg viewBox="0 0 1200 80" preserveAspectRatio="none">
+      <path d="M0,40 C200,10 400,70 600,40 C800,10 1000,70 1200,40" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" />
+    </svg>
+  </div>
+
+  <!-- ===== 3 PARCOURS ===== -->
+  <section class="parcours" id="parcours">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-num">03</span>
+        <span class="section-label">Choisis ton parcours</span>
+      </div>
+
+      <h2 class="parcours__title reveal">
+        Trois façons<br />
+        de <span class="hl">dérailler</span>.
+      </h2>
+
+      <div class="parcours__grid">
+        <article class="card reveal" data-cursor="card">
+          <div class="card__num">01</div>
+          <div class="card__icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+              <circle cx="16" cy="44" r="12" /><circle cx="48" cy="44" r="12" />
+              <path d="M16 44L32 20h12M32 20l8 24M28 20h10" />
+            </svg>
+          </div>
+          <h3>Tu viens<br />avec ton vélo</h3>
+          <p>Pose ta machine sur le stand. Un·e artiste s'en empare. Tu repars avec une pièce unique.</p>
+          <div class="card__spray"></div>
+        </article>
+
+        <article class="card reveal" data-cursor="card">
+          <div class="card__num">02</div>
+          <div class="card__icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M8 32h48M32 8v48M16 16l32 32M48 16L16 48" />
+              <circle cx="32" cy="32" r="22" />
+            </svg>
+          </div>
+          <h3>Tu n'as<br />pas de vélo</h3>
+          <p>La bourse PRO VELO te trouve une monture d'occasion. Tu l'amènes aux artistes. Magie.</p>
+          <div class="card__spray"></div>
+        </article>
+
+        <article class="card reveal" data-cursor="card">
+          <div class="card__num">03</div>
+          <div class="card__icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M12 20l40-8v44l-40 8z" />
+              <path d="M22 28v20M32 26v24M42 24v22" />
+            </svg>
+          </div>
+          <h3>Tu viens<br />juste vibrer</h3>
+          <p>Art, musique, ambiance. Entrée libre jusqu'à 20h. Pas besoin de roues pour être dans la roue.</p>
+          <div class="card__spray"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ARTISTES ===== -->
+  <section class="artistes" id="artistes">
+    <div class="container">
+      <div class="section-head section-head--light reveal">
+        <span class="section-num">04</span>
+        <span class="section-label">Le line-up</span>
+      </div>
+
+      <div class="artistes__head">
+        <h2 class="reveal">
+          Six artistes.<br />
+          <span class="hl">Six langues</span>.
+        </h2>
+        <p class="reveal">
+          Curaté par PRO VELO. Tous basés entre Lausanne, Renens et
+          Vevey. Tous sur place, du début à l'after.
+        </p>
+      </div>
+
+      <div class="artistes__grid">
+        <article class="artist reveal" data-cursor="artist">
+          <div class="artist__img">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=80" alt="Portrait de Karo" />
+          </div>
+          <div class="artist__info">
+            <span class="artist__num">01</span>
+            <h3>KARO</h3>
+            <span class="artist__discipline">Graffeuse</span>
+            <a href="#" class="artist__ig" data-cursor="link">@karo.spray ↗</a>
+          </div>
+          <div class="artist__overlay">
+            <p>Murale, lettrage, format XXL. Pose le mood global de l'édition.</p>
+          </div>
+        </article>
+
+        <article class="artist reveal" data-cursor="artist">
+          <div class="artist__img">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80" alt="Portrait de Nix" />
+          </div>
+          <div class="artist__info">
+            <span class="artist__num">02</span>
+            <h3>NIX</h3>
+            <span class="artist__discipline">Tatoueur·euse</span>
+            <a href="#" class="artist__ig" data-cursor="link">@nix.ink ↗</a>
+          </div>
+          <div class="artist__overlay">
+            <p>Flash blackwork sur les cadres — ou sur ta peau si tu insistes.</p>
+          </div>
+        </article>
+
+        <article class="artist reveal" data-cursor="artist">
+          <div class="artist__img">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=800&q=80" alt="Portrait de Milo" />
+          </div>
+          <div class="artist__info">
+            <span class="artist__num">03</span>
+            <h3>MILO</h3>
+            <span class="artist__discipline">Illustration</span>
+            <a href="#" class="artist__ig" data-cursor="link">@milo.draws ↗</a>
+          </div>
+          <div class="artist__overlay">
+            <p>Posca et stencils. Personnages, monstres, bestiaire urbain.</p>
+          </div>
+        </article>
+
+        <article class="artist reveal" data-cursor="artist">
+          <div class="artist__img">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=80" alt="Portrait de Aya" />
+          </div>
+          <div class="artist__info">
+            <span class="artist__num">04</span>
+            <h3>AYA</h3>
+            <span class="artist__discipline">Bijoux & métal</span>
+            <a href="#" class="artist__ig" data-cursor="link">@aya.metals ↗</a>
+          </div>
+          <div class="artist__overlay">
+            <p>Sonnettes, rivets, breloques. Le vélo se met sur son 31.</p>
+          </div>
+        </article>
+
+        <article class="artist reveal" data-cursor="artist">
+          <div class="artist__img">
+            <img src="https://images.unsplash.com/photo-1542327897-d73f4005b533?auto=format&fit=crop&w=800&q=80" alt="Portrait de Vlad" />
+          </div>
+          <div class="artist__info">
+            <span class="artist__num">05</span>
+            <h3>VLAD</h3>
+            <span class="artist__discipline">Textile / patchwork</span>
+            <a href="#" class="artist__ig" data-cursor="link">@vlad.studio ↗</a>
+          </div>
+          <div class="artist__overlay">
+            <p>Selles, sacoches, housses en textiles upcyclés. Pièces uniques.</p>
+          </div>
+        </article>
+
+        <article class="artist reveal" data-cursor="artist">
+          <div class="artist__img">
+            <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?auto=format&fit=crop&w=800&q=80" alt="Portrait de Zen" />
+          </div>
+          <div class="artist__info">
+            <span class="artist__num">06</span>
+            <h3>ZEN</h3>
+            <span class="artist__discipline">Photographie</span>
+            <a href="#" class="artist__ig" data-cursor="link">@zen.shoots ↗</a>
+          </div>
+          <div class="artist__overlay">
+            <p>Documente l'édition au 35mm. Polaroids offerts toute la soirée.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROGRAMME ===== -->
+  <section class="programme" id="programme">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-num">05</span>
+        <span class="section-label">Programme</span>
+      </div>
+
+      <h2 class="programme__title reveal">
+        Une journée<br />
+        en <span class="hl">six temps</span>.
+      </h2>
+
+      <ol class="timeline">
+        <li class="timeline__item reveal">
+          <span class="timeline__time">14:00</span>
+          <div class="timeline__content">
+            <h3>Ouverture &amp; bourse aux vélos</h3>
+            <p>PRO VELO installe sa bourse. Choisis ta monture d'occasion ou pose la tienne au stand customisation.</p>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <span class="timeline__time">15:00</span>
+          <div class="timeline__content">
+            <h3>Customisations live</h3>
+            <p>Les six artistes attaquent. Tu peux observer, discuter, demander. Spray, posca, fer à souder, machine à coudre.</p>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <span class="timeline__time">17:00</span>
+          <div class="timeline__content">
+            <h3>Ateliers mécaniques</h3>
+            <p>Atelier crevaison, réglage de freins, entretien chaîne. Animé par les mécanos PRO VELO. Gratuit.</p>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <span class="timeline__time">19:00</span>
+          <div class="timeline__content">
+            <h3>Vente aux enchères</h3>
+            <p>Six vélos customisés vendus aux enchères. Les bénéfices retournent aux ateliers PRO VELO.</p>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <span class="timeline__time">21:00</span>
+          <div class="timeline__content">
+            <h3>Set DJ</h3>
+            <p>Le bar ouvre. Le son monte. Le Romandie se transforme.</p>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <span class="timeline__time">23:00</span>
+          <div class="timeline__content">
+            <h3>After</h3>
+            <p>On reste tant que ça vibre. Petites surprises promises.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== PARTENAIRES ===== -->
+  <section class="partners" id="partenaires">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-num">06</span>
+        <span class="section-label">Partenaires</span>
+      </div>
+
+      <h2 class="partners__title reveal">
+        Sans eux,<br />
+        ça <span class="hl">déraille</span> moins bien.
+      </h2>
+
+      <div class="partners__grid">
+        <div class="partner reveal">
+          <div class="partner__logo">PRO VELO</div>
+          <span class="partner__role">Organisation</span>
+        </div>
+        <div class="partner reveal">
+          <div class="partner__logo">AXÉCYCLE</div>
+          <span class="partner__role">Mécanique</span>
+        </div>
+        <div class="partner reveal">
+          <div class="partner__logo">LE ROMANDIE</div>
+          <span class="partner__role">Lieu</span>
+        </div>
+        <div class="partner reveal">
+          <div class="partner__logo">2.21</div>
+          <span class="partner__role">Soutien culturel</span>
+        </div>
+        <div class="partner reveal">
+          <div class="partner__logo">VILLE DE LAUSANNE</div>
+          <span class="partner__role">Institution</span>
+        </div>
+        <div class="partner reveal">
+          <div class="partner__logo">RADIO 40</div>
+          <span class="partner__role">Média</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INSCRIPTION ===== -->
+  <section class="inscription" id="inscription">
+    <div class="container">
+      <div class="inscription__layout">
+        <div class="inscription__left">
+          <div class="section-head section-head--light reveal">
+            <span class="section-num">07</span>
+            <span class="section-label">Réserve ta place</span>
+          </div>
+
+          <h2 class="reveal">
+            On garde<br />
+            une <span class="hl">place</span><br />
+            pour toi.
+          </h2>
+
+          <div class="price reveal">
+            <div class="price__row">
+              <span>Avant 20h</span>
+              <span class="price__val">Libre</span>
+            </div>
+            <div class="price__row">
+              <span>Après 20h</span>
+              <span class="price__val">15 CHF</span>
+            </div>
+            <div class="price__included">
+              Incluant : entrée, une consommation, accès aux ateliers et au set DJ.
+            </div>
+          </div>
+
+          <div class="sticker sticker--form reveal">
+            <svg viewBox="0 0 120 120">
+              <defs>
+                <path id="circlePathForm" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0" />
+              </defs>
+              <text font-size="10" letter-spacing="2.5" fill="currentColor">
+                <textPath href="#circlePathForm">
+                  RÉSERVATION × 03.10.2026 × LAUSANNE × DERAILED ×
+                </textPath>
+              </text>
+              <text x="60" y="58" text-anchor="middle" font-size="12" fill="currentColor">RSVP</text>
+              <text x="60" y="74" text-anchor="middle" font-size="10" fill="currentColor">2026</text>
+            </svg>
+          </div>
+        </div>
+
+        <form class="form reveal" id="form" novalidate>
+          <div class="form__field">
+            <label for="firstname">Prénom</label>
+            <input type="text" id="firstname" name="firstname" required placeholder="Ton prénom" />
+          </div>
+
+          <div class="form__field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="toi@email.ch" />
+          </div>
+
+          <div class="form__field">
+            <label class="form__label-radio">Quel parcours te ressemble ?</label>
+            <div class="form__radios">
+              <label class="radio">
+                <input type="radio" name="parcours" value="1" required />
+                <span class="radio__box">
+                  <span class="radio__num">01</span>
+                  <span class="radio__txt">Je viens avec mon vélo</span>
+                </span>
+              </label>
+              <label class="radio">
+                <input type="radio" name="parcours" value="2" />
+                <span class="radio__box">
+                  <span class="radio__num">02</span>
+                  <span class="radio__txt">Je veux en acheter un</span>
+                </span>
+              </label>
+              <label class="radio">
+                <input type="radio" name="parcours" value="3" />
+                <span class="radio__box">
+                  <span class="radio__num">03</span>
+                  <span class="radio__txt">Je viens juste pour l'ambiance</span>
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn--mega" data-cursor="cta">
+            <span>Envoyer ma réservation</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+
+          <p class="form__legal">
+            En envoyant ce formulaire, tu acceptes de recevoir une confirmation par email.
+            On garde tes données pour toi, point.
+          </p>
+
+          <div class="form__success" id="formSuccess">
+            <span class="form__success-icon">✓</span>
+            <div>
+              <strong>Réservation envoyée.</strong>
+              <p>On t'envoie un email de confirmation très vite.</p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__hero" aria-hidden="true">
+        <span>DERAILED</span>
+      </div>
+
+      <div class="footer__grid">
+        <div class="footer__col">
+          <span class="footer__label">Projet</span>
+          <p>
+            DERAILED est un projet de PRO VELO Région Lausanne pour
+            promouvoir le vélo auprès des 18–25 ans.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <span class="footer__label">Liens</span>
+          <ul>
+            <li><a href="#" data-cursor="link">PRO VELO Région Lausanne ↗</a></li>
+            <li><a href="#" data-cursor="link">Instagram @derailed.lausanne ↗</a></li>
+            <li><a href="#" data-cursor="link">Mentions légales</a></li>
+            <li><a href="#" data-cursor="link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <span class="footer__label">Contact</span>
+          <p>
+            hello@derailed.ch<br />
+            Le Romandie, Place de l'Europe 1<br />
+            1003 Lausanne
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <span class="footer__label">Édition</span>
+          <p>
+            01 / 2026<br />
+            Saturday 03.10<br />
+            14:00 → 02:00
+          </p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 PRO VELO Région Lausanne</span>
+        <span class="footer__tag">Derailed by design.</span>
+        <span>Site — édition pilote</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fallback: si Motion ne charge pas (offline/CDN down), on révèle tout après 2.5s -->
+  <script>
+    setTimeout(() => {
+      if (!document.documentElement.classList.contains('motion-ready')) {
+        document.documentElement.classList.add('motion-fallback');
+      }
+    }, 2500);
+  </script>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
